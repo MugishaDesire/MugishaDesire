@@ -63,9 +63,9 @@ A full-stack, multi-role e-commerce platform for customers, admins and couriers.
 
 ### 🤝 Connect With Me
 
-- Portfolio: https://portfolio-desire.vercel.app/
-- GitHub: https://github.com/MugishaDesire
-- LinkedIn: https://www.linkedin.com/in/mugisha-desire/
+- Portfolio: [liveLink](https://portfolio-desire.vercel.app/)
+- GitHub: [link](https://github.com/MugishaDesire)
+- LinkedIn:[link](https://www.linkedin.com/in/mugisha-desire/)
 
 ---
 
