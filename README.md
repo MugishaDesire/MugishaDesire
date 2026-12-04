@@ -47,8 +47,8 @@ I'm a Computer Science graduate and Full Stack Developer passionate about buildi
 ### 🤝 Connect With Me
 
 - Portfolio: https://portfolio-desire.vercel.app/
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn profile URL
+- GitHub: https://github.com/MugishaDesire
+- LinkedIn: https://www.linkedin.com/in/mugisha-desire-8389a7282/
 
 ---
 
