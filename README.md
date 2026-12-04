@@ -23,7 +23,7 @@ I'm a Computer Science graduate and Full Stack Developer passionate about buildi
 - REST APIs
 
 **Database**
-- MySQL, SQL
+- MySQL, SQL, postgreSQL, MongoDB
 
 **Tools**
 - Git, GitHub, VS Code
